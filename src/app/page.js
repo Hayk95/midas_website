@@ -375,7 +375,7 @@ const  Home  = async () => {
           </div>
         </section>
 
-        <StatesWeOperateSection carShippingPartnerBase="http://localhost:3001" />
+        <StatesWeOperateSection carShippingPartnerBase="https://midaswaylogistics.com/" />
 
         {/* ========== FAQ ========== */}
         <section id="faq" className="sec sec--faq sec--faq-v2">
